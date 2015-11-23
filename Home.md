@@ -10,8 +10,8 @@ La web está actualmente en construcción y necesita de la **colaboración de vo
 
 Si quieres colaborar en el desarrollo puedes encontrar más información aquí [[cómo colaborar en el desarrollo|colabora-en-desarrollo]].
 
-Si lo tuyo es el diseño gráfico y CSS aquí está tu enlace [cómo colaborar en el diseño|colabora-en-diseno]].
+Si lo tuyo es el diseño gráfico y CSS aquí está tu enlace [[cómo colaborar en el diseño|colabora-en-diseno]].
 
-Por último nos haría falta mejorar los textos y añadir otros así como trabajar en las condiciones legales de uso [cómo colaborar en el contenido|colabora-en-contenido]].
+Por último nos haría falta mejorar los textos y añadir otros así como trabajar en las condiciones legales de uso [[cómo colaborar en el contenido|colabora-en-contenido]].
 
 Muchas gracias a todos por llegar a esta página, sabemos que queda poco para la fecha de las elecciones pero con un poco de esfuerzo compartido podremos salir a la luz antes de las elecciones.
