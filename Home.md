@@ -6,7 +6,7 @@ Este proyecto se basa en la idea detrás de https://voteforpolicies.org.uk/ pero
 
 ## Colabora con nosotros
 
-La web está actualmente en construcción y necesita de la **colaboración de voluntarios** para cargar en el sistema los programas electorales de cada partido, si quieres colaborar accede a este enlace [[cómo añadir datos|anade-datos]].
+La web está actualmente en construcción y necesita de la **colaboración de voluntarios** para cargar en el sistema los programas electorales de cada partido, si quieres colaborar accede a este enlace [[cómo añadir datos|Cómo-añadir-datos]].
 
 Si quieres colaborar en el **desarrollo** puedes encontrar más información aquí [[cómo colaborar en el desarrollo|colabora-en-desarrollo]].
 
