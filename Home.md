@@ -18,6 +18,6 @@ Si quieres colaborar en el **desarrollo** puedes encontrar más información aqu
 
 Si lo tuyo es el **diseño gráfico** y CSS aquí está tu enlace [[cómo colaborar en el diseño|colabora-en-diseno]].
 
-Por último nos haría falta **contenido**, mejorar los textos y añadir otros así como trabajar en las condiciones legales de uso si crees que puedes ayudar pásate por [[cómo colaborar en el contenido|colabora-en-contenido]].
+Por último nos haría falta **contenido**, mejorar los textos y añadir otros así como trabajar en las condiciones legales de uso si crees que puedes ayudar pásate por [[cómo colaborar con el contenido|colabora-con-contenido]].
 
 **Muchas gracias** a todos por llegar a esta página, sabemos que queda poco para la fecha de las elecciones pero con un poco de esfuerzo compartido podremos salir a la luz antes de las elecciones.
