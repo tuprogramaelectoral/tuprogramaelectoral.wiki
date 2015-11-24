@@ -4,4 +4,4 @@ Este proyecto utiliza una arquitectura REST escrita en PHP y el framework Symfon
 
 Para la interfaz de usuario se ha optado por AngularJS, Bootstrap y SASS. El código está en el directorio `apps/frontend`
 
-Si crees que puedes aportar tu conocimiento y experiencia solicita acceso al [Slack del proyecto](https://tuprogramaelectoral.slack.com).
+Busca alguna [issue](https://github.com/tuprogramaelectoral/tuprogramaelectoral/issues) en la que puedes aportar tu conocimiento y experiencia, te recomendamos solicitar acceso al [Slack del proyecto](https://tuprogramaelectoral.slack.com) donde podremos organizarnos mejor sobre el trabajo que falta por hacer.
