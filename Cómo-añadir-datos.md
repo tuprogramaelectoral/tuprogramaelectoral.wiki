@@ -20,7 +20,7 @@ Accede a la copia que has realizado del repositorio, y navega al fichero que qui
 
 ## 4.- Mezcla con el repositorio original
 
-Navega a la raiz del repositorio y busca el botón _new pull request_, en el desplegable _base fork_ elige `tuprogramaelectoral/tuprogramaelectoral`, revisa tus cambios y si te convencen pulsa en el botón _create pull request_. Ahora debes revisa el título, escribe un comentario sobre tus cambios, y pulsa el botón _create pull request_.
+Navega a la raiz del repositorio y busca el botón _new pull request_, en el desplegable _base fork_ elige `tuprogramaelectoral/tuprogramaelectoral`, revisa tus cambios y si te convencen pulsa en el botón _create pull request_. Ahora debes revisa el título, escribir un comentario sobre tus cambios, y pulsa el botón _create pull request_.
 
 Tu pull request será revisado por nosotros u otros colaboradores y en caso de ser correcto será mezclado con el repositorio original, no te preocupes por este proceso de revisión ya que básicamente sólo queremos que los datos sean legibles por el sistema y que sean fieles al contenido que representan, de todas formas siempre se podrán añadir comentarios e ir realizando pequeños cambios.
 
