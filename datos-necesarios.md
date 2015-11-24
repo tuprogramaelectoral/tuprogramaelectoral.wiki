@@ -24,10 +24,10 @@ Es uno de los partidos que se presenta a las elecciones generales, se ha decidid
 
 ### Formato
 
-Ejemplo: `data/partido/partido-socialista-obrero-espanol/partido.json`
+Ejemplo: `data/partido/partido-socialista/partido.json`
 ```json
 {
-  "nombre": "Partido Socialista Obrero Español",
+  "nombre": "Partido Socialista",
   "siglas": "PSOE",
   "programa": "http://www.psoe.es/transparencia/informacion-politica-organizativa/programas-electorales/"
 }
