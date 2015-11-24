@@ -16,9 +16,11 @@ Accede al repositorio de código del proyecto en [https://github.com/tuprogramae
 
 ## 3.- Añade contenido
 
-Accede a la copia que has realizado del repositorio, y navega al fichero que quieres modificar, todos los datos se encuentran en el directorio `data` y están en formato json o markdown. Dale al _botón del lápiz_ y modifica el fichero. Cuando hayas terminado, añade un título, una descripción del cambio que has realizado y marca la opción  _Create a new branch for this commit and start a pull request_ de esta forma añadirás tus cambios a tu repositorio local e iniciarás el proceso de mezcla con el repositorio original. Ahora debes revisa el título, amplía la descripción, si lo consideras oportuno, y pulsa el botón _create pull request_.
+Accede a la copia que has realizado del repositorio, y navega al fichero que quieres modificar, todos los datos se encuentran en el directorio `data` y están en formato json o markdown. Dale al _botón del lápiz_ y modifica el fichero. Cuando hayas terminado, añade un título, una descripción del cambio que has realizado y marca la opción  _Commit directly to the master branch_ de esta forma añadirás tus cambios a tu repositorio local, continúa editando el fichero de esta forma hasta que estés contento con los cambios. El siguiente paso será enviar los cambios al repositorio original.
 
 ## 4.- Mezcla con el repositorio original
+
+Navega a la raiz del repositorio y busca el botón _new pull request_, en el desplegable _base fork_ elige `tuprogramaelectoral/tuprogramaelectoral`, revisa tus cambios y si te convencen pulsa en el botón _create pull request_. Ahora debes revisa el título, escribe un comentario sobre tus cambios, y pulsa el botón _create pull request_.
 
 Tu pull request será revisado por nosotros u otros colaboradores y en caso de ser correcto será mezclado con el repositorio original, no te preocupes por este proceso de revisión ya que básicamente sólo queremos que los datos sean legibles por el sistema y que sean fieles al contenido que representan, de todas formas siempre se podrán añadir comentarios e ir realizando pequeños cambios.
 
