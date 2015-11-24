@@ -4,6 +4,12 @@ Es una web que muestra los programas electorales de cada partido clasificados po
 
 Este proyecto se basa en la idea detrás de https://voteforpolicies.org.uk/ pero empezando desde cero.
 
+Puedes **ponerte en contacto** con nosotros:
+ - Escribiendo al perfil de twitter [@TuProgElectoral](https://twitter.com/TuProgElectoral)
+ - Abriendo una [issue](https://github.com/tuprogramaelectoral/tuprogramaelectoral/issues)
+ - Pidiendo accesso al canal de Slack [aquí](https://github.com/tuprogramaelectoral/tuprogramaelectoral/issues/1)
+ - O escribiendo a contactar@tuprogramaelectoral.es
+
 ## Colabora con nosotros
 
 La web está actualmente en construcción y necesita de la **colaboración de voluntarios** para cargar en el sistema los programas electorales de cada partido, si quieres colaborar accede a este enlace [[cómo añadir datos|Cómo-añadir-datos]].
