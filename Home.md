@@ -3,6 +3,7 @@
 Es una web que muestra los programas electorales de cada partido clasificados por ámbitos de actuación, los usuarios eligen las políticas de cada programa que consideran más afines a su ideología y al final del proceso muestra que porcentaje de afinidad tiene el usuario con cada partido y su selección de políticas.
 
 Este proyecto se basa en la idea detrás de https://voteforpolicies.org.uk/
+
 Puedes **ponerte en contacto** con nosotros:
  - Escribiendo al perfil de twitter [@TuProgElectoral](https://twitter.com/TuProgElectoral)
  - Abriendo una [issue](https://github.com/tuprogramaelectoral/tuprogramaelectoral/issues)
