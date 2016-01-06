@@ -9,8 +9,7 @@ Accede a [[descripción del proyecto]] para descubrir en qué consiste lo que qu
 Puedes **ponerte en contacto** con nosotros:
  - Escribiendo al perfil de twitter [@TuProgElectoral](https://twitter.com/TuProgElectoral)
  - Abriendo una [issue](https://github.com/tuprogramaelectoral/tuprogramaelectoral/issues)
- - Pidiendo accesso al canal de Slack [aquí](https://github.com/tuprogramaelectoral/tuprogramaelectoral/issues/1)
- - O escribiendo a contactar@tuprogramaelectoral.es
+ - O pidiendo accesso al canal de Slack [aquí](https://github.com/tuprogramaelectoral/tuprogramaelectoral/issues/1)
 
 ## Colabora con nosotros
 
